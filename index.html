@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LiveScore | Football Livescores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <a href="#" class="brand" data-page="home">
+        LIVE<span>SCORE</span>
+    </a>
+
+    <nav>
+        <a href="#" data-page="home" class="active">Home</a>
+        <a href="#" data-page="live">Live Scores</a>
+        <a href="#" data-page="fixtures">Fixtures</a>
+        <a href="#" data-page="results">Results</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="eyebrow">THE HOME OF FOOTBALL</span>
+        <h1>EVERY GOAL.<br><span>EVERY MOMENT.</span></h1>
+        <p>Live football scores, fixtures and results from around the world.</p>
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input id="teamSearch" type="text"
+                placeholder="Search teams or competitions...">
+            <button id="clearSearch">×</button>
+        </div>
+    </div>
+</section>
+
+<main class="container">
+
+    <div class="welcome-row">
+        <div>
+            <h2 id="sectionTitle">Football Centre</h2>
+            <p>Follow all the football action.</p>
+        </div>
+        <span class="live-label">● LIVE UPDATES</span>
+    </div>
+
+    <section class="date-controls">
+        <button id="previousDate">❮</button>
+        <input type="date" id="matchDate">
+        <button id="todayDate">TODAY</button>
+        <button id="nextDate">❯</button>
+    </section>
+
+    <h3 class="small-heading">COMPETITIONS</h3>
+
+    <section class="leagues">
+        <button class="active" data-league="all">All</button>
+        <button data-league="Premier League">Premier League</button>
+        <button data-league="La Liga">La Liga</button>
+        <button data-league="Bundesliga">Bundesliga</button>
+        <button data-league="Serie A">Serie A</button>
+        <button data-league="Ligue 1">Ligue 1</button>
+        <button data-league="Champions League">Champions League</button>
+    </section>
+
+    <section class="matches-section">
+        <div class="matches-heading">
+            <h2>⚽ Matches</h2>
+            <span id="matchCount">Loading...</span>
+        </div>
+
+        <div class="matches" id="matches">
+            <div class="loading">Loading football matches...</div>
+        </div>
+    </section>
+
+    <section id="matchDetails" class="details" hidden>
+        <button id="closeDetails" class="back-button">
+            ← Back to matches
+        </button>
+        <div id="detailsContent"></div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="brand">LIVE<span>SCORE</span></div>
+    <p>Your home for football scores, fixtures and results.</p>
+    <p>© 2027 LiveScore. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
